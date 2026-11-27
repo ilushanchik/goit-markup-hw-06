@@ -23,25 +23,30 @@
     <header class="header" id="header">
       <div class="container header-container">
         <a class="main-title header-title" href="./index.html"
-          ><span>WEB</span>STUDIO</a
+          ><span class="logo-accent">WEB</span>STUDIO</a
         >
         <nav>
           <ul class="header-list-nav">
-            <li><a class="current" href="#features">Features</a></li>
-            <li><a href="#team">Team</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a class="nav-link current" href="#features">Features</a></li>
+            <li><a class="nav-link" href="#team">Team</a></li>
+            <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
           </ul>
         </nav>
         <address class="header-address-container">
           <ul class="header-list-contact">
             <li>
-              <a href="mailto:info@devstudio.com"> info@devstudio.com </a>
+              <a class="contact-link" href="mailto:info@devstudio.com"> info@devstudio.com </a>
             </li>
             <li>
-              <a href="tel:+110001111111">+11 (000) 111-11-11</a>
+              <a class="contact-link" href="tel:+110001111111">+11 (000) 111-11-11</a>
             </li>
           </ul>
         </address>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu">
+          <svg width="24" height="24" aria-hidden="true">
+            <use href="./images/icons.svg#icon-menu"></use>
+          </svg>
+        </button>
       </div>
     </header>
     <main>
@@ -55,7 +60,7 @@
         <div class="container">
           <h2 class="sr-only">Our features</h2>
           <ul class="features-list">
-            <li>
+            <li class="feature-item">
               <div class="feature-icon-box">
                 <svg width="64" height="64" aria-hidden="true">
                   <use href="./images/icons.svg#icon-antenna"></use>
@@ -67,7 +72,7 @@
                 the perfect and creative solution.
               </p>
             </li>
-            <li>
+            <li class="feature-item">
               <div class="feature-icon-box">
                 <svg width="64" height="64" aria-hidden="true">
                   <use href="./images/icons.svg#icon-clock"></use>
@@ -79,7 +84,7 @@
                 within the shortest possible time.
               </p>
             </li>
-            <li>
+            <li class="feature-item">
               <div class="feature-icon-box">
                 <svg width="64" height="64" aria-hidden="true">
                   <use href="./images/icons.svg#icon-diagram"></use>
@@ -91,7 +96,7 @@
                 opportunities and minimize risk.
               </p>
             </li>
-            <li>
+            <li class="feature-item">
               <div class="feature-icon-box">
                 <svg width="64" height="64" aria-hidden="true">
                   <use href="./images/icons.svg#icon-astronaut"></use>
@@ -111,7 +116,12 @@
           <h2 class="team-title">Our Team</h2>
           <ul class="team-list">
             <li class="team-item">
-              <img src="./images/team-1.jpg" alt="Mark Guerrero" width="264" />
+              <img
+                src="./images/team-1.jpg"
+                srcset="./images/team-1.jpg 1x, ./images/team-1@2x.jpg 2x"
+                alt="Mark Guerrero"
+                width="264"
+              />
               <div class="team-info">
                 <h3 class="team-item-title">Mark Guerrero</h3>
                 <p class="team-item-text">Product Designer</p>
@@ -164,7 +174,12 @@
               </div>
             </li>
             <li class="team-item">
-              <img src="./images/team-2.jpg" alt="Tom Ford" width="264" />
+              <img
+                src="./images/team-2.jpg"
+                srcset="./images/team-2.jpg 1x, ./images/team-2@2x.jpg 2x"
+                alt="Tom Ford"
+                width="264"
+              />
               <div class="team-info">
                 <h3 class="team-item-title">Tom Ford</h3>
                 <p class="team-item-text">Frontend Developer</p>
@@ -217,7 +232,12 @@
               </div>
             </li>
             <li class="team-item">
-              <img src="./images/team-3.jpg" alt="Camila Garcia" width="264" />
+              <img
+                src="./images/team-3.jpg"
+                srcset="./images/team-3.jpg 1x, ./images/team-3@2x.jpg 2x"
+                alt="Camila Garcia"
+                width="264"
+              />
               <div class="team-info">
                 <h3 class="team-item-title">Camila Garcia</h3>
                 <p class="team-item-text">Marketing</p>
@@ -270,7 +290,12 @@
               </div>
             </li>
             <li class="team-item">
-              <img src="./images/team-4.jpg" alt="Daniel Wilson" width="264" />
+              <img
+                src="./images/team-4.jpg"
+                srcset="./images/team-4.jpg 1x, ./images/team-4@2x.jpg 2x"
+                alt="Daniel Wilson"
+                width="264"
+              />
               <div class="team-info">
                 <h3 class="team-item-title">Daniel Wilson</h3>
                 <p class="team-item-text">UI Designer</p>
@@ -332,7 +357,9 @@
             <li class="portfolio-item">
               <div class="portfolio-thumb">
                 <img
+                  class="portfolio-image"
                   src="./images/banking-app.jpg"
+                  srcset="./images/banking-app.jpg 1x, ./images/banking-app@2x.jpg 2x"
                   alt="Banking App"
                   width="360"
                 />
@@ -350,7 +377,9 @@
             <li class="portfolio-item">
               <div class="portfolio-thumb">
                 <img
+                  class="portfolio-image"
                   src="./images/cashless-payment.jpg"
+                  srcset="./images/cashless-payment.jpg 1x, ./images/cashless-payment@2x.jpg 2x"
                   alt="Cashless Payment"
                   width="360"
                 />
@@ -368,7 +397,9 @@
             <li class="portfolio-item">
               <div class="portfolio-thumb">
                 <img
+                  class="portfolio-image"
                   src="./images/meditation-app.jpg"
+                  srcset="./images/meditation-app.jpg 1x, ./images/meditation-app@2x.jpg 2x"
                   alt="Meditation App"
                   width="360"
                 />
@@ -386,7 +417,9 @@
             <li class="portfolio-item">
               <div class="portfolio-thumb">
                 <img
+                  class="portfolio-image"
                   src="./images/taxi-services.jpg"
+                  srcset="./images/taxi-services.jpg 1x, ./images/taxi-services@2x.jpg 2x"
                   alt="Taxi Service"
                   width="360"
                 />
@@ -404,7 +437,9 @@
             <li class="portfolio-item">
               <div class="portfolio-thumb">
                 <img
+                  class="portfolio-image"
                   src="./images/screen-illustration.jpg"
+                  srcset="./images/screen-illustration.jpg 1x, ./images/screen-illustration@2x.jpg 2x"
                   alt="Screen Illustrations"
                   width="360"
                 />
@@ -422,7 +457,9 @@
             <li class="portfolio-item">
               <div class="portfolio-thumb">
                 <img
+                  class="portfolio-image"
                   src="./images/online-cources.jpg"
+                  srcset="./images/online-cources.jpg 1x, ./images/online-cources@2x.jpg 2x"
                   alt="Online Courses"
                   width="360"
                 />
@@ -445,7 +482,7 @@
       <div class="container footer-layout">
         <div class="footer-brand">
           <a class="main-title footer-title" href="./index.html"
-            ><span>WEB</span>STUDIO</a
+            ><span class="logo-accent">WEB</span>STUDIO</a
           >
           <p class="footer-text">
             Increase the flow of customers and sales for your business with
@@ -523,7 +560,61 @@
         </div>
       </div>
     </footer>
-    <div class="backdrop is-open" id="modal">
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu-content">
+        <button class="mobile-menu-close" type="button" aria-label="Close menu">
+          <svg width="8" height="8" aria-hidden="true">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+        <nav aria-label="Mobile navigation">
+          <ul class="mobile-nav-list">
+            <li><a class="mobile-nav-link mobile-current" href="#features">Features</a></li>
+            <li><a class="mobile-nav-link" href="#team">Team</a></li>
+            <li><a class="mobile-nav-link" href="#portfolio">Portfolio</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-menu-bottom">
+          <address>
+            <ul class="mobile-contact-list">
+              <li><a class="mobile-contact-link mobile-current" href="tel:+110001111111">+11 (000) 111-11-11</a></li>
+              <li><a class="mobile-contact-link" href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+            </ul>
+          </address>
+          <ul class="social-list mobile-social-list">
+            <li>
+              <a class="social-link mobile-social-link" href="./images/icons.svg#icon-instagram" aria-label="Instagram">
+                <svg width="24" height="24" aria-hidden="true">
+                  <use href="./images/icons.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link mobile-social-link" href="./images/icons.svg#icon-x" aria-label="X">
+                <svg width="24" height="24" aria-hidden="true">
+                  <use href="./images/icons.svg#icon-x"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link mobile-social-link" href="./images/icons.svg#icon-facebook" aria-label="Facebook">
+                <svg width="24" height="24" aria-hidden="true">
+                  <use href="./images/icons.svg#icon-facebook"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link mobile-social-link" href="./images/icons.svg#icon-linkedin" aria-label="LinkedIn">
+                <svg width="24" height="24" aria-hidden="true">
+                  <use href="./images/icons.svg#icon-linkedin"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="backdrop" id="modal">
       <div
         class="modal"
         role="dialog"
@@ -621,8 +712,8 @@
               <span class="custom-checkbox">
                 <svg
                   class="checkbox-icon"
-                  width="10"
-                  height="8"
+                  width="8.32"
+                  height="6.11"
                   aria-hidden="true"
                 >
                   <use href="./images/icons.svg#icon-check"></use>

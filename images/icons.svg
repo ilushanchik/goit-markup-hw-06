@@ -50,4 +50,7 @@
   <symbol id="icon-check" viewBox="0 0 10 8" fill="currentColor">
     <path d="M3.5 5.5 1.2 3.2 0 4.4 3.5 8 10 1.2 8.8 0Z"/>
   </symbol>
+  <symbol id="icon-menu" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M3 5h18v2H3zM3 11h18v2H3zM3 17h18v2H3z"/>
+  </symbol>
 </svg>
